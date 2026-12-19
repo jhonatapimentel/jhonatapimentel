@@ -75,8 +75,6 @@
 | 🏋️ **[FitFlow](https://github.com/jhonatapimentel/fitflow)** | App de treino e dieta: registro de exercícios, cálculo de calorias e busca de alimentos (Open Food Facts) | React Native · Expo · SQLite · Zustand · Zod |
 | 🏷️ **[Promo](https://github.com/jhonatapimentel/cupom)** · [ver online](https://cupom-lemon.vercel.app) | Site de promoções da Amazon e do Mercado Livre com links de afiliado | React · Vercel |
 
-> Flow Finance e FitFlow foram construídos com **desenvolvimento assistido por IA** (Claude Code), guiados por PRD, roadmap e regras de projeto escritas para o agente.
-
 ---
 
 ### 📫 Contato
